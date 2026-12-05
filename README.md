@@ -1,105 +1,148 @@
-<p align="center"> <a href="https://goodfirstissue.xyloslabs.com" target="_blank"> <img src="assets/readme-logo.svg" alt="Good First Issue"> </a> </p> <p align="center"> <a href="https://github.com/Xylos-Labs/good-first-issue/stargazers"><img src="https://img.shields.io/github/stars/Xylos-Labs/good-first-issue" alt="GitHub stars"></a> <a href="https://github.com/Xylos-Labs/good-first-issue/network/members"><img src="https://img.shields.io/github/forks/Xylos-Labs/good-first-issue" alt="GitHub forks"></a> <a href="https://github.com/Xylos-Labs/good-first-issue/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Xylos-Labs/good-first-issue" alt="License: MIT"></a> <a href="https://github.com/Xylos-Labs/good-first-issue/issues"><img src="https://img.shields.io/github/issues/Xylos-Labs/good-first-issue" alt="Open issues"></a> </p>
-
+<p align="center">
+  <a href="https://goodfirstissue.xyloslabs.com" target="_blank">
+    <img src="assets/readme-logo.svg" alt="Good First Issue">
+  </a>
+</p>
+ 
+<p align="center">
+  <a href="https://github.com/Xylos-Labs/good-first-issue/stargazers"><img src="https://img.shields.io/github/stars/Xylos-Labs/good-first-issue" alt="GitHub stars"></a>
+  <a href="https://github.com/Xylos-Labs/good-first-issue/network/members"><img src="https://img.shields.io/github/forks/Xylos-Labs/good-first-issue" alt="GitHub forks"></a>
+  <a href="https://github.com/Xylos-Labs/good-first-issue/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Xylos-Labs/good-first-issue" alt="License: MIT"></a>
+  <a href="https://github.com/Xylos-Labs/good-first-issue/issues"><img src="https://img.shields.io/github/issues/Xylos-Labs/good-first-issue" alt="Open issues"></a>
+</p>
+ 
+---
+ 
 Welcome!
-
-Good First Issue is an initiative to curate easy pickings from popular projects, so developers who have never contributed to open source can get started quickly.
-
+ 
+**Good First Issue** is an initiative to curate easy pickings from popular projects, so developers who have never contributed to open source can get started quickly.
+ 
 Open-source maintainers are always looking to get more people involved, but new developers generally think it is challenging to become a contributor. We believe getting developers to fix super-easy issues removes the barrier for future contributions. This is why Good First Issue exists.
-
-Browse all new good first issues at goodfirstissue.xyloslabs.com - new good first issues are listed there.
-
-Tracked repositories
-
-Counts below cover open issues labelled good first issue or help wanted, plus the variants other projects use for the same idea: easy, E-good-first-issue, beginner and good-first-issue. "Open linked PRs" counts the open pull requests that mention a tracked issue number (for example "Fixes #123").
-
+ 
+**Browse all new good first issues at [goodfirstissue.xyloslabs.com](https://goodfirstissue.xyloslabs.com) - new good first issues are listed there.**
+ 
+## Tracked repositories
+ 
+Counts below cover open issues labelled `good first issue` or `help wanted`,
+**plus** the variants other projects use for the same idea: `easy`,
+`E-good-first-issue`, `beginner` and `good-first-issue`. "Open linked PRs"
+counts the open pull
+requests that mention a tracked issue number (for example "Fixes #123").
+ 
 <!-- BEGIN REPOS -->
-Repository	Language	Stars	Open issues	Open linked PRs
-Xylos-Labs/agent-memory-mini	Python	3	15	5
-Xylos-Labs/agent-ops-mini	Python	1	16	0
-Xylos-Labs/xylos-llm-apps	Python	0	23	1
-Xylos-Labs/dna-promoter-classifier	Python	1	5	0
-microsoft/vscode	TypeScript	195410	114	0
-kubernetes/kubernetes	Go	128910	100	2
-vercel/next.js	JavaScript	143960	11	0
-facebook/react	JavaScript	252412	1	0
-python/cpython	Python	77939	0	0
-golang/go	Go	139475	100	0
-rust-lang/rust	Rust	122347	0	0
-freeCodeCamp/freeCodeCamp	TypeScript	459930	11	9
-firstcontributions/first-contributions	-	57088	1	0
-nodejs/node	JavaScript	123564	13	0
-supabase/supabase-py	Python	2645	0	0
-eym-the-dev/applocktv	Kotlin	4	0	0
-loophalt/loophalt	Python	44	65	24
-getsentry/sentry	Python	45934	6	0
-JeelGajera/jspdf-md-renderer	TypeScript	24	7	5
-PicadoLabs/build-with-ai	JavaScript	8	3	0
-ironbook-labs/ironbook	TypeScript	0	0	0
-aden-hive/hive	Python	11204	195	4
-arc53/DocsGPT	Python	18398	10	3
-aregtech/areg-sdk	C++	369	11	0
-arferreira/rapina	Rust	0	0	0
-giselles-ai/giselle	TypeScript	561	0	0
-kestra-io/kestra	Java	30454	52	2
-kstonekuan/tambourine-voice	Rust	396	3	0
-lingdojo/kana-dojo	TypeScript	3963	101	23
-mlco2/codecarbon	Python	1959	6	1
-petertzy/markdown-reader	Python	48	0	0
-sandstorm-io/sandstorm	JavaScript	7079	15	5
-foobara/foobara	Ruby	39	0	0
-keephq/keep	Python	12582	12	1
+ 
+| Repository | Language | Stars | Open issues | Open linked PRs |
+| --- | --- | ---: | ---: | ---: |
+| [Xylos-Labs/agent-memory-mini](https://github.com/Xylos-Labs/agent-memory-mini) | Python | 3 | [15](https://github.com/Xylos-Labs/agent-memory-mini/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 5 |
+| [Xylos-Labs/agent-ops-mini](https://github.com/Xylos-Labs/agent-ops-mini) | Python | 1 | [16](https://github.com/Xylos-Labs/agent-ops-mini/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [Xylos-Labs/xylos-llm-apps](https://github.com/Xylos-Labs/xylos-llm-apps) | Python | 0 | [23](https://github.com/Xylos-Labs/xylos-llm-apps/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 1 |
+| [Xylos-Labs/dna-promoter-classifier](https://github.com/Xylos-Labs/dna-promoter-classifier) | Python | 1 | [5](https://github.com/Xylos-Labs/dna-promoter-classifier/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [microsoft/vscode](https://github.com/microsoft/vscode) | TypeScript | 195410 | [114](https://github.com/microsoft/vscode/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Go | 128910 | [100](https://github.com/kubernetes/kubernetes/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 2 |
+| [vercel/next.js](https://github.com/vercel/next.js) | JavaScript | 143960 | [11](https://github.com/vercel/next.js/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [facebook/react](https://github.com/facebook/react) | JavaScript | 252412 | [1](https://github.com/facebook/react/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [python/cpython](https://github.com/python/cpython) | Python | 77939 | [0](https://github.com/python/cpython/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [golang/go](https://github.com/golang/go) | Go | 139475 | [100](https://github.com/golang/go/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | Rust | 122347 | [0](https://github.com/rust-lang/rust/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | TypeScript | 459930 | [11](https://github.com/freeCodeCamp/freeCodeCamp/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 9 |
+| [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) | - | 57088 | [1](https://github.com/firstcontributions/first-contributions/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [nodejs/node](https://github.com/nodejs/node) | JavaScript | 123564 | [13](https://github.com/nodejs/node/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [supabase/supabase-py](https://github.com/supabase/supabase-py) | Python | 2645 | [0](https://github.com/supabase/supabase-py/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [eym-the-dev/applocktv](https://github.com/eym-the-dev/applocktv) | Kotlin | 4 | [0](https://github.com/eym-the-dev/applocktv/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [loophalt/loophalt](https://github.com/loophalt/loophalt) | Python | 44 | [65](https://github.com/loophalt/loophalt/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 24 |
+| [getsentry/sentry](https://github.com/getsentry/sentry) | Python | 45934 | [6](https://github.com/getsentry/sentry/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [JeelGajera/jspdf-md-renderer](https://github.com/JeelGajera/jspdf-md-renderer) | TypeScript | 24 | [7](https://github.com/JeelGajera/jspdf-md-renderer/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 5 |
+| [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | JavaScript | 8 | [3](https://github.com/PicadoLabs/build-with-ai/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [ironbook-labs/ironbook](https://github.com/ironbook-labs/ironbook) | TypeScript | 0 | [0](https://github.com/ironbook-labs/ironbook/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [aden-hive/hive](https://github.com/aden-hive/hive) | Python | 11204 | [195](https://github.com/aden-hive/hive/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 4 |
+| [arc53/DocsGPT](https://github.com/arc53/DocsGPT) | Python | 18398 | [10](https://github.com/arc53/DocsGPT/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 3 |
+| [aregtech/areg-sdk](https://github.com/aregtech/areg-sdk) | C++ | 369 | [11](https://github.com/aregtech/areg-sdk/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [arferreira/rapina](https://github.com/arferreira/rapina) | Rust | 0 | [0](https://github.com/arferreira/rapina/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [giselles-ai/giselle](https://github.com/giselles-ai/giselle) | TypeScript | 561 | [0](https://github.com/giselles-ai/giselle/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [kestra-io/kestra](https://github.com/kestra-io/kestra) | Java | 30454 | [52](https://github.com/kestra-io/kestra/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 2 |
+| [kstonekuan/tambourine-voice](https://github.com/kstonekuan/tambourine-voice) | Rust | 396 | [3](https://github.com/kstonekuan/tambourine-voice/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | TypeScript | 3963 | [101](https://github.com/lingdojo/kana-dojo/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 23 |
+| [mlco2/codecarbon](https://github.com/mlco2/codecarbon) | Python | 1959 | [6](https://github.com/mlco2/codecarbon/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 1 |
+| [petertzy/markdown-reader](https://github.com/petertzy/markdown-reader) | Python | 48 | [0](https://github.com/petertzy/markdown-reader/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [sandstorm-io/sandstorm](https://github.com/sandstorm-io/sandstorm) | JavaScript | 7079 | [15](https://github.com/sandstorm-io/sandstorm/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 5 |
+| [foobara/foobara](https://github.com/foobara/foobara) | Ruby | 39 | [0](https://github.com/foobara/foobara/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 0 |
+| [keephq/keep](https://github.com/keephq/keep) | Python | 12582 | [12](https://github.com/keephq/keep/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22help%20wanted%22) | 1 |
+ 
 <!-- END REPOS -->
-
-The table above is refreshed daily by the refresh workflow (see .github/workflows/refresh.yml). Each count links to that repo's open tracked-issue search on GitHub. The raw data behind the table lives in data/issues.json (issues, with a linked_prs field per issue) and data/pull_requests.json (open pull requests linked to tracked issues).
-
-Adding a new project
-
+ 
+The table above is refreshed daily by the refresh workflow (see
+`.github/workflows/refresh.yml`). Each count links to that repo's open
+tracked-issue search on GitHub. The raw data behind the table lives in
+`data/issues.json` (issues, with a `linked_prs` field per issue) and
+`data/pull_requests.json` (open pull requests linked to tracked issues).
+ 
+## Adding a new project
+ 
 You are welcome to add a new project to Good First Issue, and we encourage all projects - old and new, big and small.
-
-Suggest a repository by opening a request issue
-
+ 
+**[Suggest a repository by opening a request issue](../../issues/new?template=suggest_repo.md)**
+ 
 To maintain the quality of projects in Good First Issue, please make sure the GitHub repository meets the following criteria:
-
-Requirement	Description
-Good First Issues	At least 3 open issues with beginner-friendly labels (good first issue, help wanted, etc.)
-Active Maintenance	Recent commits and activity
-README.md	Detailed setup instructions
-CONTRIBUTING.md	Guidelines for new contributors
-License	Valid open source license
-
+ 
+| Requirement | Description |
+| --- | --- |
+| Good First Issues | At least 3 open issues with beginner-friendly labels (`good first issue`, `help wanted`, etc.) |
+| Active Maintenance | Recent commits and activity |
+| README.md | Detailed setup instructions |
+| CONTRIBUTING.md | Guidelines for new contributors |
+| License | Valid open source license |
+ 
 Once your suggestion is reviewed and approved, it will be added to the tracked list above.
-
-Add a repository
-Add one owner/repo line to data/repositories.txt.
-Run the fetch script to refresh the data and the table:
-sh
+ 
+## Add a repository
+ 
+1. Add one `owner/repo` line to `data/repositories.txt`.
+2. Run the fetch script to refresh the data and the table:
+ 
+```sh
 python -m gfi.fetch
-Commit data/repositories.txt, data/issues.json, data/pull_requests.json and README.md.
-
-The repo must have open issues labelled good first issue or help wanted and be actively maintained - see CONTRIBUTING.md for the criteria.
-
-How it works
-
-gfi/fetch.py is stdlib-only Python 3.10+. It reads data/repositories.txt, calls the GitHub REST API for each repo (repo metadata, open issues for each tracked label, and open pull requests), writes data/issues.json and data/pull_requests.json, and rewrites the table in this README between the <!-- BEGIN REPOS --> and <!-- END REPOS --> markers. An issue carrying several tracked labels is listed once, with all of them recorded in its matched_labels field. The tracked labels live in the LABELS list in gfi/fetch.py.
-
-sh
+```
+ 
+3. Commit `data/repositories.txt`, `data/issues.json`,
+   `data/pull_requests.json` and `README.md`.
+ 
+The repo must have open issues labelled `good first issue` or `help wanted`
+and be actively maintained - see [CONTRIBUTING.md](CONTRIBUTING.md) for the
+criteria.
+ 
+## How it works
+ 
+`gfi/fetch.py` is stdlib-only Python 3.10+. It reads
+`data/repositories.txt`, calls the GitHub REST API for each repo (repo
+metadata, open issues for each tracked label, and open pull requests), writes
+`data/issues.json` and `data/pull_requests.json`, and rewrites the table in
+this README between the `<!-- BEGIN REPOS -->` and `<!-- END REPOS -->`
+markers. An issue carrying several tracked labels is listed once, with all of
+them recorded in its `matched_labels` field. The tracked labels live in the
+`LABELS` list in `gfi/fetch.py`.
+ 
+```sh
 # Refresh the data (needs no token for the default repo list,
 # but a token raises the limit from 60 to 5,000 requests/hour)
 GITHUB_TOKEN=ghp_... python -m gfi.fetch
-
+ 
 # Run the tests (stdlib unittest, no network)
 python -m unittest discover -s tests -v
-
-A scheduled workflow runs the fetch daily at 06:00 UTC and commits data/issues.json, data/pull_requests.json and README.md back to main when they change.
-
-Contributors
-
+```
+ 
+A scheduled workflow runs the fetch daily at 06:00 UTC and commits
+`data/issues.json`, `data/pull_requests.json` and `README.md` back to `main`
+when they change.
+ 
+## Contributors
+ 
 Thanks to everyone who contributes to Good First Issue.
-
-Contributors
-
-License
-
-MIT - see LICENSE.
-
-To preview fetched counts without modifying generated JSON or this README, run python -m gfi.fetch --dry-run. Network requests and authentication behave as in a normal refresh.
+ 
+[![Contributors](https://contrib.rocks/image?repo=Xylos-Labs/good-first-issue)](https://github.com/Xylos-Labs/good-first-issue/graphs/contributors)
+ 
+## License
+ 
+MIT - see [LICENSE](LICENSE).
+ 
+To preview fetched counts without modifying generated JSON or this README, run `python -m gfi.fetch --dry-run`. Network requests and authentication behave as in a normal refresh.
+ 
