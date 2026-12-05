@@ -1,5 +1,5 @@
 """Tests for gfi.fetch helpers. Stdlib unittest, no network access."""
-
+from unittest import mock
 import sys
 import unittest
 from pathlib import Path
@@ -211,7 +211,59 @@ class TestRepoTable(unittest.TestCase):
     def test_update_readme_table_missing_markers(self):
         readme = "# Title\n\nNo markers here.\n"
         self.assertEqual(fetch.update_readme_table(readme, "| new |"), readme)
+class TestRepoHealthCheck(unittest.TestCase):
+    def test_archived_and_renamed_repo(self):
+        fake_meta = {
+            "archived": True,
+            "full_name": "owner/new-name",
+            "language": "Python",
+            "stargazers_count": 10,
+        }
+        notes: list[str] = []
+        with mock.patch.object(fetch, "api_get", side_effect=[fake_meta, [], []]):
+            issues, lang, stars, err = fetch.fetch_repo_issues(
+                "owner/old-name", None, notes_out=notes
+            )
+        self.assertEqual(issues, [])
+        self.assertEqual(lang, "Python")
+        self.assertEqual(stars, 10)
+        self.assertEqual(err, "")
+        self.assertEqual(notes, ["archived", "renamed to owner/new-name"])
 
+    def test_archived_only_repo(self):
+        fake_meta = {
+            "archived": True,
+            "full_name": "owner/repo",
+            "language": "Python",
+            "stargazers_count": 5,
+        }
+        notes: list[str] = []
+        with mock.patch.object(fetch, "api_get", side_effect=[fake_meta, [], []]):
+            fetch.fetch_repo_issues("owner/repo", None, notes_out=notes)
+        self.assertEqual(notes, ["archived"])
 
+    def test_renamed_only_repo(self):
+        fake_meta = {
+            "archived": False,
+            "full_name": "owner/new-repo",
+            "language": "Python",
+            "stargazers_count": 5,
+        }
+        notes: list[str] = []
+        with mock.patch.object(fetch, "api_get", side_effect=[fake_meta, [], []]):
+            fetch.fetch_repo_issues("owner/old-repo", None, notes_out=notes)
+        self.assertEqual(notes, ["renamed to owner/new-repo"])
+
+    def test_fine_repo(self):
+        fake_meta = {
+            "archived": False,
+            "full_name": "owner/repo",
+            "language": "Python",
+            "stargazers_count": 5,
+        }
+        notes: list[str] = []
+        with mock.patch.object(fetch, "api_get", side_effect=[fake_meta, [], []]):
+            fetch.fetch_repo_issues("owner/repo", None, notes_out=notes)
+        self.assertEqual(notes, [])
 if __name__ == "__main__":
     unittest.main()
