@@ -128,7 +128,7 @@ class TestTrackedLabels(unittest.TestCase):
         return api_get
 
     def test_new_labels_are_tracked(self):
-        for label in ("easy", "E-good-first-issue", "beginner", "good-first-issue"):
+        for label in ("easy", "E-good-first-issue", "E-easy", "beginner", "good-first-issue"):
             self.assertIn(label, fetch.LABELS)
 
     def test_issue_with_two_labels_is_listed_once(self):

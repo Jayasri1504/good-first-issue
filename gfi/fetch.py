@@ -57,6 +57,7 @@ LABELS = [
     "help wanted",
     "easy",
     "E-good-first-issue",
+    "E-easy",
     "beginner",
     "good-first-issue",
 ]
